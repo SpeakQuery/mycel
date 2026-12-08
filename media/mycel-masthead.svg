@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160" role="img" aria-labelledby="title desc">
+  <title id="title">Mycel · Powered by Speak Query</title>
+  <desc id="desc">The Mycel network mark in mint, beside an illuminated gateway connecting three nodes.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".2" gradientUnits="objectBoundingBox">
+      <stop stop-color="#07130f"/><stop offset=".58" stop-color="#102921"/><stop offset="1" stop-color="#081b20"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#59f2bc" stop-opacity=".19"/><stop offset="1" stop-color="#59f2bc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="word" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f4fff9"/><stop offset="1" stop-color="#8effc8"/>
+    </linearGradient>
+    <pattern id="grid" width="56" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 0 56 32m0-32L0 32" fill="none" stroke="#a2e3cc" stroke-opacity=".1" stroke-width=".7"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="160" rx="16" fill="url(#night)"/>
+  <path d="M392 0h492q16 0 16 16v128q0 16-16 16H392Z" fill="url(#grid)"/>
+  <ellipse cx="661" cy="90" rx="226" ry="108" fill="url(#glow)"/>
+  <g transform="translate(33 46) scale(1.08)" fill="#57ffb6" stroke="#57ffb6">
+    <path d="m32 32-18-14m18 14 18-16m-18 16 16 16m-16-16L16 46M14 18l36-2M16 46l32 2" fill="none" stroke-width="2.8"/>
+    <circle cx="32" cy="32" r="6"/><circle cx="14" cy="18" r="4"/><circle cx="50" cy="16" r="4"/><circle cx="48" cy="48" r="4"/><circle cx="16" cy="46" r="4"/>
+  </g>
+  <g font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+    <text x="117" y="90" font-size="73" font-weight="750" letter-spacing="-4" fill="url(#word)">Mycel</text>
+    <text x="121" y="122" font-size="21" fill="#c4e2d4">Powered by <tspan fill="#74f6bf" font-weight="700">Speak Query</tspan></text>
+  </g>
+  <g fill="none" stroke-linejoin="round">
+    <path d="m432 94 61 35 77-44 62 35 68-39 61 35 65-37" stroke="#51ad96" stroke-width="1.5"/>
+    <path d="m501 64 57-33 79 46 56-32 56 32 72-41" stroke="#77c6cd" stroke-width="1.4"/>
+    <path d="m531 151 68-40 58 34 87-50" stroke="#cf9f69" stroke-width="1.3"/>
+  </g>
+  <g stroke-linejoin="round" stroke-width="1.45">
+    <g stroke="#6cffbd">
+      <path d="m639 86 46-27 46 27-46 27Z" fill="#163e31"/><path d="m639 86 46 27v12l-46-27Z" fill="#0d2c25"/><path d="m685 113 46-27v12l-46 27Z" fill="#215943"/>
+      <path d="m639 64 46-27 46 27-46 27Z" fill="#7eeeb2"/><path d="m639 64 46 27v12l-46-27Z" fill="#245c49"/><path d="m685 91 46-27v12l-46 27Z" fill="#318a69"/>
+      <path d="m666 64 19-11 19 11-19 11Z" fill="#d7ffe8" stroke="none"/>
+    </g>
+    <g stroke="#ffc77a"><path d="m545 39 12-7 12 7-12 7Z" fill="#ffca77"/><path d="m545 39 12 7v11l-12-7Z" fill="#87542c"/><path d="m557 46 12-7v11l-12 7Z" fill="#af7142"/></g>
+    <g stroke="#91e0f6"><path d="m807 40 14-8 14 8-14 8Z" fill="#abedfa"/><path d="m807 40 14 8v12l-14-8Z" fill="#306070"/><path d="m821 48 14-8v12l-14 8Z" fill="#437e90"/></g>
+    <g fill="#ffbd71" stroke="#ffdfae"><circle cx="494" cy="129" r="3"/><circle cx="761" cy="116" r="3"/></g>
+  </g>
+</svg>

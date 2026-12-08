@@ -20,7 +20,7 @@ Mycel is a local, single-user MCP gateway. Everything below uses real features o
 
 ## 1–4. The four tested personas
 
-Full evidence, numbers and caveats for these four are in the README section [Who is it for?](../README.md#-who-is-it-for). In short:
+Full evidence, numbers and caveats for these four are in the technical guide section [Who is it for?](../GUIDE.md#-who-is-it-for). In short:
 
 - **1. 🔬 Researchers and data analysts** — **MEASURED (with caveat).** A 20,000-row CSV becomes a ref plus a digest; a Code Mode scan finds what a text search missed.
 - **2. 🧑‍💻 Developers with many MCP servers** — **PARTIAL.** 8 servers, 80 tools: 17.9k → 1.16k definition tokens where the client sends them all.

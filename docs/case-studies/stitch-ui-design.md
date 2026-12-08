@@ -103,8 +103,8 @@ The at-a-glance table above holds the measured numbers; both arms completed 6 sc
 
 1. `npm install -g @speakquery/mycel`, then create `mycel.yaml` and `secrets.env` as above (get a Stitch API key from Google; never commit it).
 2. `export MCP_TOOL_TIMEOUT=1200000`.
-3. Run the same task prompt twice with Claude Code, once with Stitch and filesystem wired directly, once with only Mycel wired in (`mycel serve`, see the [Quickstart](../../README.md#-quickstart)). Use the same model and the same operational hints.
-4. Compare the CLI cost estimate, turns and wall time, and the size of the tool results in each transcript. See [See what you save](../../README.md#-see-what-you-save) for the per-call figures Mycel records.
+3. Run the same task prompt twice with Claude Code, once with Stitch and filesystem wired directly, once with only Mycel wired in (`mycel serve`, see the [Quickstart](../../GUIDE.md#-quickstart)). Use the same model and the same operational hints.
+4. Compare the CLI cost estimate, turns and wall time, and the size of the tool results in each transcript. See [See what you save](../../GUIDE.md#-see-what-you-save) for the per-call figures Mycel records.
 5. Protocol for fair comparisons: [benchmark-protocol.md](../benchmark-protocol.md).
 
 ## Mock-service check (not the real Stitch)
